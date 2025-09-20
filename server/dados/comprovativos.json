@@ -1,0 +1,524 @@
+[
+  {
+    "chave": "CI29H8T4UPL.",
+    "valor": "18.00",
+    "origem": "mpesa",
+    "timestamp": "2025-09-03T11:13:17.948Z",
+    "remetente": "112416910213311@lid",
+    "grupo": "120363402260581410@g.us"
+  },
+  {
+    "chave": "CI29H8T4UPL.",
+    "valor": 18,
+    "grupo": "120363402581432499@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "mpesa",
+    "timestamp": "2025-09-03T11:37:56.242Z"
+  },
+  {
+    "chave": "PP250903.1439.g78381.",
+    "valor": 18,
+    "grupo": "120363402581432499@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "emola",
+    "destino": "",
+    "timestamp": "2025-09-03T12:48:34.787Z"
+  },
+  {
+    "chave": "CI36H92C3KS.",
+    "valor": 18,
+    "grupo": "120363402260581410@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "mpesa",
+    "destino": "",
+    "timestamp": "2025-09-03T13:02:03.477Z"
+  },
+  {
+    "chave": "CI36H92C3KS.",
+    "valor": 18,
+    "grupo": "120363402581432499@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "mpesa",
+    "destino": "",
+    "timestamp": "2025-09-03T13:02:21.895Z"
+  },
+  {
+    "chave": "CI33H92KKJL.",
+    "valor": 18,
+    "grupo": "120363402260581410@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "mpesa",
+    "destino": "",
+    "timestamp": "2025-09-03T13:38:50.619Z"
+  },
+  {
+    "chave": "PP250903.1237.O64204.",
+    "valor": 18,
+    "grupo": "120363402260581410@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "emola",
+    "destino": "",
+    "timestamp": "2025-09-03T13:40:59.905Z"
+  },
+  {
+    "chave": "CI11H8EXCWP.",
+    "valor": 36,
+    "grupo": "120363402260581410@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "mpesa",
+    "destino": "",
+    "timestamp": "2025-09-03T13:42:12.952Z"
+  },
+  {
+    "chave": "PP202509031512.dggxz",
+    "valor": 18,
+    "grupo": "120363402581432499@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "E-Mola",
+    "destino": "",
+    "timestamp": "2025-09-03T15:12:07.597Z"
+  },
+  {
+    "chave": "CHT9H71Z2WP.",
+    "valor": 18,
+    "grupo": "120363402260581410@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "mpesa",
+    "destino": "",
+    "timestamp": "2025-09-03T15:19:05.565Z"
+  },
+  {
+    "chave": "CI32H97BCY2.",
+    "valor": 20,
+    "grupo": "120363402581432499@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "mpesa",
+    "destino": "",
+    "timestamp": "2025-09-03T18:03:05.785Z"
+  },
+  {
+    "chave": "CI32H97BCY2.",
+    "valor": 20,
+    "grupo": "120363402260581410@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "mpesa",
+    "destino": "",
+    "timestamp": "2025-09-03T18:33:31.628Z"
+  },
+  {
+    "chave": "CI31H98M0PP.",
+    "valor": 370,
+    "grupo": "120363402581432499@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "mpesa",
+    "destino": "",
+    "timestamp": "2025-09-03T19:55:22.406Z"
+  },
+  {
+    "grupo": "120363420523081574@g.us",
+    "numero": "857869798",
+    "nome": "fatima",
+    "origem": "mpesa",
+    "data": "2025-09-05",
+    "valor": "0.00"
+  },
+  {
+    "grupo": "120363420523081574@g.us",
+    "numero": "857869798",
+    "nome": "fatima",
+    "origem": "mpesa",
+    "data": "2025-09-05",
+    "valor": "0.00"
+  },
+  {
+    "grupo": "120363420523081574@g.us",
+    "numero": "857869798",
+    "nome": "fatima",
+    "origem": "mpesa",
+    "data": "2025-09-05",
+    "valor": "0.00"
+  },
+  {
+    "grupo": "120363420523081574@g.us",
+    "numero": "857869798",
+    "nome": "fatima",
+    "origem": "mpesa",
+    "data": "2025-09-05",
+    "valor": "0.00"
+  },
+  {
+    "grupo": "120363420523081574@g.us",
+    "numero": "857869798",
+    "nome": "fatima",
+    "origem": "mpesa",
+    "data": "2025-09-05",
+    "valor": "0.00"
+  },
+  {
+    "grupo": "120363420523081574@g.us",
+    "numero": "868350271",
+    "nome": "fatima buanar djestar",
+    "origem": "emola",
+    "data": "2025-09-05",
+    "valor": "0.00"
+  },
+  {
+    "grupo": "120363261435914476@g.us",
+    "numero": "868350271",
+    "nome": "fatima buanar djestar",
+    "origem": "emola",
+    "data": "2025-09-05",
+    "valor": "0.00"
+  },
+  {
+    "chave": "CH12345",
+    "valor": 100,
+    "grupo": "120363400396420117@g.us",
+    "remetente": "69377126875148@lid",
+    "origem": "mpesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-06T11:47:14.396Z"
+  },
+  {
+    "chave": "CH12345",
+    "valor": 100,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "mpesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-06T11:47:35.703Z"
+  },
+  {
+    "chave": "CI69HAC1TTB.",
+    "valor": 18,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-06T12:07:07.626Z"
+  },
+  {
+    "chave": "PP250906.0838.n04549.",
+    "valor": 18,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "E-Mola",
+    "destino": "258868350271",
+    "timestamp": "2025-09-06T12:19:00.838Z"
+  },
+  {
+    "chave": "PP250906.1427.s97372.",
+    "valor": 18,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "E-Mola",
+    "destino": "258868350271",
+    "timestamp": "2025-09-06T12:35:56.721Z"
+  },
+  {
+    "chave": "CI64HAAO5NK.",
+    "valor": 175,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-06T12:47:45.740Z"
+  },
+  {
+    "chave": "PP250905.1752.Q63283.",
+    "valor": 20,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "E-Mola",
+    "destino": "258868350271",
+    "timestamp": "2025-09-06T12:48:32.518Z"
+  },
+  {
+    "chave": "CI69HABH7ON.",
+    "valor": 20,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-06T12:54:53.177Z"
+  },
+  {
+    "chave": "PP250906.1536.N61955.",
+    "valor": 36,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "E-Mola",
+    "destino": "258868350271",
+    "timestamp": "2025-09-06T13:51:07.646Z"
+  },
+  {
+    "chave": "CI62HAHL6CO.",
+    "valor": 24,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T05:49:53.115Z"
+  },
+  {
+    "chave": "PP250907.0910.a25315.",
+    "valor": 18,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "E-Mola",
+    "destino": "258868350271",
+    "timestamp": "2025-09-07T07:39:59.455Z"
+  },
+  {
+    "chave": "PP250906.1830.932137.",
+    "valor": 18,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "E-Mola",
+    "destino": "258868350271",
+    "timestamp": "2025-09-07T07:47:27.698Z"
+  },
+  {
+    "chave": "CI66HAHXBM6.",
+    "valor": 18,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T07:55:31.719Z"
+  },
+  {
+    "chave": "PP250907.0809.i25499.",
+    "valor": 18,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "E-Mola",
+    "destino": "258868350271",
+    "timestamp": "2025-09-07T07:58:40.418Z"
+  },
+  {
+    "chave": "PP250907.1001.D06357.",
+    "valor": 20,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "E-Mola",
+    "destino": "258868350271",
+    "timestamp": "2025-09-07T08:09:18.688Z"
+  },
+  {
+    "chave": "CI75HAPDUFP.",
+    "valor": 45,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T12:03:38.854Z"
+  },
+  {
+    "chave": "CHL9H45Q4FN.",
+    "valor": 18,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T13:04:09.896Z"
+  },
+  {
+    "chave": "CI7Z0HAQ7IMU.",
+    "valor": 18,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T13:21:54.046Z"
+  },
+  {
+    "chave": "CI65HAEXDON.",
+    "valor": 36,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "imagem",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T13:44:59.129Z"
+  },
+  {
+    "chave": "CI75HAPDUFP.",
+    "valor": 45,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T14:15:35.949Z"
+  },
+  {
+    "chave": "CI7Z0HAQ7IMU.",
+    "valor": 18,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T16:10:19.567Z"
+  },
+  {
+    "chave": "CI66HAHXBM6.",
+    "valor": 18,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T16:29:56.042Z"
+  },
+  {
+    "chave": "CI78S8HAVOOQG.",
+    "valor": 18,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T19:29:26.301Z"
+  },
+  {
+    "chave": "Cl66HAHXBM",
+    "valor": 18,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T19:30:37.007Z"
+  },
+  {
+    "chave": "CI74HAVL2B2.",
+    "valor": 20,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T20:05:29.414Z"
+  },
+  {
+    "chave": "PP250907.2007.n94458.",
+    "valor": 36,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "E-Mola",
+    "destino": "258868350271",
+    "timestamp": "2025-09-07T20:47:08.708Z"
+  },
+  {
+    "chave": "CI75HAOV6IT.",
+    "valor": 130,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "M-Pesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T21:15:06.724Z"
+  },
+  {
+    "chave": "CI72HAUPC94.",
+    "valor": 18,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "desconhecida",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T21:36:57.129Z"
+  },
+  {
+    "chave": "PP250907.1028.d58618.",
+    "valor": 90,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "emola",
+    "destino": "258868350271",
+    "timestamp": "2025-09-07T21:37:53.374Z"
+  },
+  {
+    "chave": "CI72HAUPC94.",
+    "valor": 18,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "desconhecida",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T21:44:05.144Z"
+  },
+  {
+    "chave": "CI71HAU0HZH.",
+    "valor": 20,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "mpesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T21:50:47.359Z"
+  },
+  {
+    "chave": "CI71HAU0HZH.",
+    "valor": 20,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "mpesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-07T21:50:52.494Z"
+  },
+  {
+    "chave": "CI88HB24M52.",
+    "valor": 18,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "desconhecida",
+    "destino": "258857869798",
+    "timestamp": "2025-09-08T12:16:56.514Z"
+  },
+  {
+    "chave": "CI82HAXBD8K.",
+    "valor": 18,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "desconhecida",
+    "destino": "258857869798",
+    "timestamp": "2025-09-08T13:07:49.252Z"
+  },
+  {
+    "chave": "CI82HB0QCMY.",
+    "valor": 20,
+    "grupo": "120363261435914476@g.us",
+    "remetente": "258857869798@s.whatsapp.net",
+    "origem": "mpesa",
+    "destino": "258857869798",
+    "timestamp": "2025-09-08T13:12:37.516Z"
+  },
+  {
+    "chave": "PP250908.0718.Q83425.",
+    "valor": 18,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "emola",
+    "destino": "258868350271",
+    "timestamp": "2025-09-08T13:20:23.931Z"
+  },
+  {
+    "chave": "PP250908.2006.f24882.",
+    "valor": 10,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "emola",
+    "destino": "258868350271",
+    "timestamp": "2025-09-09T11:59:35.046Z"
+  },
+  {
+    "chave": "PP250909.1425.O45617.",
+    "valor": 90,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "emola",
+    "destino": "258868350271",
+    "timestamp": "2025-09-09T13:52:53.443Z"
+  },
+  {
+    "chave": "PP250909.1424.f69828.",
+    "valor": 45,
+    "grupo": "120363420523081574@g.us",
+    "remetente": "112416910213311@lid",
+    "origem": "emola",
+    "destino": "258868350271",
+    "timestamp": "2025-09-09T13:53:45.553Z"
+  }
+]

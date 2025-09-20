@@ -1,0 +1,15 @@
+{
+  "watch": [
+    "index.js",
+    "gatilhos.js",
+    "destinos.js",
+    "concorrentes.js",
+    "compras.js",
+    "boasvindas.js",
+    "furtivos.js",
+    "agendador.js",
+    "utils/"
+  ],
+  "ext": "js,json",
+  "exec": "node index.js"
+}

@@ -1,0 +1,10 @@
+node_modules/
+.local-chromium/
+*.dll
+*.exe
+*.log
+*.zip
+*.tar.gz
+# Ignorar dependências e arquivos grandes
+node_modules/
+server/node_modules/puppeteer/.local-chromium/

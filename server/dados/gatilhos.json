@@ -1,0 +1,11 @@
+{
+  "boa noite": "como estás",
+  "*confirmado": "{💳 *Pagamento M-Pesa Detectado!* \n\n\n⏳ @user _Aguarde alguns instantes enquanto o admin confirma o seu pagamento._  \n\n💡 `Qualquer tentativa de enviar comprovativos falsos, resulta em banimento!`\n\n✅ _Até já!!!_ 🚀}",
+  "*id da transacao pp": "{💳 *Pagamento E-Mola Detectado!* \n\n\n⏳ @user _Aguarde alguns instantes enquanto o admin confirma o seu pagamento._  \n\n💡 `Qualquer tentativa de enviar comprovativos falsos, resulta em banimento!`\n\n✅ _Até já!!!_ 🚀}",
+  "120363402260581410@g.us": {
+    "id da transacao pp": "{💳 *Pagamento E-Mola Detectado!* \n\n\n⏳ @user _Aguarde alguns instantes enquanto o admin confirma o seu pagamento._  \n\n💡 `Qualquer tentativa de enviar comprovativos falsos, resulta em banimento!`\n\n✅ _Até já!!!_ 🚀}"
+  },
+  "120363402581432499@g.us": {
+    "gatilho": "resposta"
+  }
+}

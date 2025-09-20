@@ -1,0 +1,2817 @@
+{
+  "840243388": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "857869798": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    },
+    "258848564316-1608670874@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "873337911": {
+    "258848564316-1587546220@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "876928100": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "112416910213311": {
+    "120363403976096146@g.us": {
+      "saldo": -12,
+      "chavesUsadas": [
+        "CIH2HEM96K4",
+        "CIH2HEM96F4",
+        "CIG0HEEH4YA",
+        "CIG0HEEH4Y7",
+        "CIG0HEEH8Y7",
+        "PP250917.1737.G71411.",
+        "PP250917.2144.W05409.",
+        "PP250917.2144.W05709.",
+        "PP250917.2144.W05909.",
+        "PP250917.2144.W07409.",
+        "PP250917.2144.W99409.",
+        "PP250917.2144.W99479.",
+        "PP250917.2144.W99419.",
+        "PP250917.2144.W97409.",
+        "PP250917.2144.W99109.",
+        "PP250917.2144.W79409.",
+        "PP250917.2144.W91209.",
+        "PP250917.2144.W15409.",
+        "PP250917.2144.W20409.",
+        "PP250917.2144.W20209.",
+        "PP250917.2144.W20450.",
+        "PP250917.2144.W22050.",
+        "PP250917.2144.W22150."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIH2HEM96K4",
+          "data": "2025-09-17T13:06:34.037Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "849074818",
+          "mb": 1024,
+          "data": "2025-09-17T13:06:41.369Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIH2HEM96F4",
+          "data": "2025-09-17T13:21:10.056Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "849074818",
+          "mb": 1024,
+          "data": "2025-09-17T13:21:27.202Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 20,
+          "chave": "CIG0HEEH4YA",
+          "data": "2025-09-17T13:46:46.445Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "856673664",
+          "mb": 1024,
+          "data": "2025-09-17T13:46:53.806Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 20,
+          "chave": "CIG0HEEH4Y7",
+          "data": "2025-09-17T15:16:30.973Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "856673664",
+          "mb": 1024,
+          "data": "2025-09-17T15:16:36.506Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 20,
+          "chave": "CIG0HEEH8Y7",
+          "data": "2025-09-17T15:18:42.286Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "857869798",
+          "mb": 1024,
+          "data": "2025-09-17T15:19:47.065Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250917.1737.G71411.",
+          "data": "2025-09-17T15:41:06.659Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844999177",
+          "mb": 1024,
+          "data": "2025-09-17T15:41:23.617Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W05409.",
+          "data": "2025-09-18T05:34:10.817Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "857869798",
+          "mb": 2048,
+          "data": "2025-09-18T05:34:16.033Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W05709.",
+          "data": "2025-09-18T05:46:50.280Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "857869798",
+          "mb": 2048,
+          "data": "2025-09-18T05:46:54.939Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W05909.",
+          "data": "2025-09-18T06:08:33.106Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "856673664",
+          "mb": 2048,
+          "data": "2025-09-18T06:08:39.269Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W07409.",
+          "data": "2025-09-18T06:15:07.353Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "856673664",
+          "mb": 2048,
+          "data": "2025-09-18T06:15:15.714Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W99409.",
+          "data": "2025-09-18T06:15:56.894Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "856673664",
+          "mb": 2048,
+          "data": "2025-09-18T06:16:03.102Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W99479.",
+          "data": "2025-09-18T06:35:55.470Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "856673664",
+          "mb": 2048,
+          "data": "2025-09-18T06:36:06.045Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W99419.",
+          "data": "2025-09-18T06:47:49.445Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "856673664",
+          "mb": 2048,
+          "data": "2025-09-18T06:47:55.346Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W97409.",
+          "data": "2025-09-18T06:48:33.012Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "856673664",
+          "mb": 2048,
+          "data": "2025-09-18T06:48:38.850Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W99109.",
+          "data": "2025-09-18T06:49:18.809Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "856673664",
+          "mb": 2048,
+          "data": "2025-09-18T06:49:22.233Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W79409.",
+          "data": "2025-09-18T07:07:18.737Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "868350271",
+          "mb": 2048,
+          "data": "2025-09-18T07:07:28.800Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W91209.",
+          "data": "2025-09-18T07:12:07.562Z"
+        },
+        {
+          "tipo": "sistema",
+          "acao": "troca_sim",
+          "motivo": "limite atingido",
+          "data": "2025-09-18T07:12:15.573Z"
+        },
+        {
+          "tipo": "sistema",
+          "acao": "troca_sim",
+          "motivo": "limite atingido",
+          "data": "2025-09-18T07:12:30.092Z"
+        },
+        {
+          "tipo": "sistema",
+          "acao": "troca_sim",
+          "motivo": "limite atingido",
+          "data": "2025-09-18T07:12:53.911Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "857869798",
+          "mb": 2048,
+          "data": "2025-09-18T07:16:11.725Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W15409.",
+          "data": "2025-09-18T07:16:37.775Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "857869798",
+          "mb": 2048,
+          "data": "2025-09-18T07:17:00.034Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W20409.",
+          "data": "2025-09-18T07:20:05.754Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "857869798",
+          "mb": 2048,
+          "data": "2025-09-18T07:20:12.613Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W20209.",
+          "data": "2025-09-18T07:25:06.004Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "857869798",
+          "mb": 2048,
+          "data": "2025-09-18T07:25:12.945Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W20450.",
+          "data": "2025-09-18T07:27:57.115Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "857869798",
+          "mb": 2048,
+          "data": "2025-09-18T07:28:03.285Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W22050.",
+          "data": "2025-09-18T08:07:29.662Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "853225270",
+          "mb": 1024,
+          "data": "2025-09-18T08:28:15.085Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250917.2144.W22150.",
+          "data": "2025-09-19T19:39:49.600Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "853225270",
+          "mb": 2048,
+          "data": "2025-09-19T19:39:55.182Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "857797567",
+          "mb": 1024,
+          "data": "2025-09-19T19:58:30.953Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "842681127",
+          "mb": 1024,
+          "data": "2025-09-19T22:47:52.826Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 41984,
+      "ultimoComprovativo": 0
+    }
+  },
+  "43173581709492": {
+    "120363403976096146@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258857869798": {
+    "258857869798@s.whatsapp.net": {
+      "saldo": 276,
+      "chavesUsadas": [
+        "PP250918.2104.D21153.",
+        "CII2HF7LH32",
+        "CII2HF88GY4",
+        "CIJ9HFBAUJ1",
+        "PP250919.1003.X91080.",
+        "PP250919.1559.S01253.",
+        "CIJ5HFHDO2H"
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 1000,
+          "chave": "PP250918.2104.D21153.",
+          "data": "2025-09-18T20:13:13.777Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "853020301",
+          "mb": 1024,
+          "data": "2025-09-18T20:13:26.803Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CII2HF7LH32",
+          "data": "2025-09-18T20:14:05.780Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "857869798",
+          "mb": 1024,
+          "data": "2025-09-18T20:14:20.881Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "840607383",
+          "mb": 1024,
+          "data": "2025-09-18T20:17:29.296Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "857359936",
+          "mb": 1024,
+          "data": "2025-09-18T20:19:40.854Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "857359936",
+          "mb": 1024,
+          "data": "2025-09-18T20:20:08.629Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "841540986",
+          "mb": 2048,
+          "data": "2025-09-18T20:23:08.948Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "841540986",
+          "mb": 1024,
+          "data": "2025-09-18T20:23:39.974Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "841540986",
+          "mb": 1024,
+          "data": "2025-09-18T20:24:12.677Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "850501773",
+          "mb": 1024,
+          "data": "2025-09-18T20:38:59.042Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "850501773",
+          "mb": 1024,
+          "data": "2025-09-18T20:39:19.425Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "850501773",
+          "mb": 1024,
+          "data": "2025-09-18T20:39:36.312Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "850501773",
+          "mb": 1024,
+          "data": "2025-09-18T20:40:26.711Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "855140145",
+          "mb": 1024,
+          "data": "2025-09-18T20:41:00.808Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CII2HF88GY4",
+          "data": "2025-09-18T21:11:11.513Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "849074818",
+          "mb": 1024,
+          "data": "2025-09-18T21:11:38.202Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "841767632",
+          "mb": 1024,
+          "data": "2025-09-18T21:51:19.889Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "841767632",
+          "mb": 1024,
+          "data": "2025-09-18T22:16:41.551Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "841767632",
+          "mb": 1024,
+          "data": "2025-09-18T22:16:44.007Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "841767632",
+          "mb": 1024,
+          "data": "2025-09-18T22:24:07.276Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "841767632",
+          "mb": 1024,
+          "data": "2025-09-18T22:24:14.259Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "841767632",
+          "mb": 1024,
+          "data": "2025-09-18T22:31:11.084Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "841767632",
+          "mb": 1024,
+          "data": "2025-09-18T22:31:16.503Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "841767632",
+          "mb": 1024,
+          "data": "2025-09-18T22:37:09.948Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "841767632",
+          "mb": 1024,
+          "data": "2025-09-18T22:37:16.185Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848355945",
+          "mb": 1024,
+          "data": "2025-09-19T05:18:29.818Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 72,
+          "numeroDestino": "844755896",
+          "mb": 4096,
+          "data": "2025-09-19T07:28:10.914Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 72,
+          "numeroDestino": "844755896",
+          "mb": 4096,
+          "data": "2025-09-19T07:28:47.249Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "851570812",
+          "mb": 1024,
+          "data": "2025-09-19T07:47:43.757Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 54,
+          "numeroDestino": "850480806",
+          "mb": 3072,
+          "data": "2025-09-19T08:11:40.557Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "850480806",
+          "mb": 2048,
+          "data": "2025-09-19T08:12:24.024Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "850480806",
+          "mb": 2048,
+          "data": "2025-09-19T08:13:10.366Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "850480806",
+          "mb": 2048,
+          "data": "2025-09-19T08:13:46.436Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 54,
+          "numeroDestino": "840671118",
+          "mb": 3072,
+          "data": "2025-09-19T08:18:24.057Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 54,
+          "numeroDestino": "840671118",
+          "mb": 3072,
+          "data": "2025-09-19T08:19:19.583Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 54,
+          "numeroDestino": "840671118",
+          "mb": 3072,
+          "data": "2025-09-19T08:23:24.543Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845871180",
+          "mb": 1024,
+          "data": "2025-09-19T08:38:43.023Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845871180",
+          "mb": 1024,
+          "data": "2025-09-19T08:39:11.452Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845871180",
+          "mb": 1024,
+          "data": "2025-09-19T08:39:32.346Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845871180",
+          "mb": 1024,
+          "data": "2025-09-19T08:39:56.575Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "851677874",
+          "mb": 1024,
+          "data": "2025-09-19T08:56:36.313Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 1000,
+          "chave": "CIJ9HFBAUJ1",
+          "data": "2025-09-19T08:59:59.026Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848363324",
+          "mb": 1024,
+          "data": "2025-09-19T09:00:08.567Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848363324",
+          "mb": 1024,
+          "data": "2025-09-19T09:00:29.657Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848363324",
+          "mb": 1024,
+          "data": "2025-09-19T09:00:50.737Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848363324",
+          "mb": 1024,
+          "data": "2025-09-19T09:01:01.328Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848363324",
+          "mb": 1024,
+          "data": "2025-09-19T09:01:25.417Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848363324",
+          "mb": 1024,
+          "data": "2025-09-19T09:02:05.505Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.1003.X91080.",
+          "data": "2025-09-19T09:04:40.418Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844999177",
+          "mb": 1024,
+          "data": "2025-09-19T09:04:52.195Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844999177",
+          "mb": 1024,
+          "data": "2025-09-19T09:08:42.875Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844999177",
+          "mb": 1024,
+          "data": "2025-09-19T09:09:18.859Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844999177",
+          "mb": 1024,
+          "data": "2025-09-19T09:51:53.940Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844999177",
+          "mb": 1024,
+          "data": "2025-09-19T09:52:13.192Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844999177",
+          "mb": 1024,
+          "data": "2025-09-19T09:52:26.792Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844999177",
+          "mb": 1024,
+          "data": "2025-09-19T09:52:53.715Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "857420962",
+          "mb": 1024,
+          "data": "2025-09-19T11:35:06.174Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "857420962",
+          "mb": 1024,
+          "data": "2025-09-19T11:35:47.702Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "849191008",
+          "mb": 1024,
+          "data": "2025-09-19T11:51:42.161Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "849191008",
+          "mb": 1024,
+          "data": "2025-09-19T11:52:10.270Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "852153763",
+          "mb": 1024,
+          "data": "2025-09-19T11:52:47.466Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "849191008",
+          "mb": 1024,
+          "data": "2025-09-19T12:01:48.178Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "849191008",
+          "mb": 1024,
+          "data": "2025-09-19T12:02:15.758Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "849191008",
+          "mb": 1024,
+          "data": "2025-09-19T12:02:18.262Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "856147760",
+          "mb": 1024,
+          "data": "2025-09-19T12:04:04.325Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "856147760",
+          "mb": 1024,
+          "data": "2025-09-19T12:04:35.283Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "856147760",
+          "mb": 1024,
+          "data": "2025-09-19T12:10:29.340Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "856147760",
+          "mb": 1024,
+          "data": "2025-09-19T12:10:31.526Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 180,
+          "numeroDestino": "856147760",
+          "mb": 10240,
+          "data": "2025-09-19T12:10:53.184Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "856147760",
+          "mb": 1024,
+          "data": "2025-09-19T12:10:56.463Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "847555868",
+          "mb": 1024,
+          "data": "2025-09-19T13:40:48.439Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "847555868",
+          "mb": 1024,
+          "data": "2025-09-19T13:41:22.531Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.1559.S01253.",
+          "data": "2025-09-19T15:02:50.002Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "843763047",
+          "mb": 1024,
+          "data": "2025-09-19T15:03:12.843Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "847555868",
+          "mb": 1024,
+          "data": "2025-09-19T15:03:53.039Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 40,
+          "chave": "CIJ5HFHDO2H",
+          "data": "2025-09-19T15:34:00.912Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "847171704",
+          "mb": 1024,
+          "data": "2025-09-19T15:34:12.741Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "847171704",
+          "mb": 1024,
+          "data": "2025-09-19T15:35:38.074Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844417573",
+          "mb": 1024,
+          "data": "2025-09-19T16:11:58.686Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844908602",
+          "mb": 1024,
+          "data": "2025-09-19T16:58:12.679Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848355945",
+          "mb": 1024,
+          "data": "2025-09-20T06:38:49.549Z"
+        }
+      ],
+      "transferenciasHoje": 1,
+      "totalCompras": 104448
+    },
+    "258848564316-1608670874@g.us": {
+      "saldo": 88,
+      "chavesUsadas": [
+        "CIG0HEEH4YA",
+        "PP250917.1815.P12756.",
+        "PP250918.1326.O86759.",
+        "CII4HF1YD2I",
+        "CII4HF02D2I",
+        "CII4HL02D2I",
+        "CII4HF82D2I",
+        "CII4HF92D2I",
+        "PP250918.1326.O86959.",
+        "PP250918.2104.D15753.",
+        "CIJ7HFJ1ZC5",
+        "CIJ7HF51ZC5",
+        "CIJ0HFN4CCC",
+        "CIJ0HFN4CAC"
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 20,
+          "chave": "CIG0HEEH4YA",
+          "data": "2025-09-17T13:46:03.340Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "856673664",
+          "mb": 1024,
+          "data": "2025-09-17T13:46:12.536Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 25,
+          "chave": "PP250917.1815.P12756.",
+          "data": "2025-09-18T09:04:18.881Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844908602",
+          "mb": 1024,
+          "data": "2025-09-18T09:35:28.532Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 175,
+          "chave": "PP250918.1326.O86759.",
+          "data": "2025-09-18T12:43:12.675Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 180,
+          "numeroDestino": "857869798",
+          "mb": 10240,
+          "data": "2025-09-18T12:43:26.877Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 30,
+          "chave": "CII4HF1YD2I",
+          "data": "2025-09-18T13:15:48.340Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845871180",
+          "mb": 1024,
+          "data": "2025-09-18T13:15:52.646Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 30,
+          "chave": "CII4HF02D2I",
+          "data": "2025-09-18T13:16:06.592Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845871180",
+          "mb": 1024,
+          "data": "2025-09-18T13:16:16.380Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "850501773",
+          "mb": 1024,
+          "data": "2025-09-18T13:24:18.766Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "857869798",
+          "mb": 1024,
+          "data": "2025-09-18T13:45:10.496Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "840671118",
+          "mb": 1024,
+          "data": "2025-09-18T13:59:01.095Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "857791156",
+          "mb": 1024,
+          "data": "2025-09-18T14:00:19.612Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "857791156",
+          "mb": 1024,
+          "data": "2025-09-18T14:03:14.076Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "857791156",
+          "mb": 1024,
+          "data": "2025-09-18T14:04:43.822Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "842854630",
+          "mb": 1024,
+          "data": "2025-09-18T14:08:46.571Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844908602",
+          "mb": 1024,
+          "data": "2025-09-18T15:03:06.323Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 30,
+          "chave": "CII4HL02D2I",
+          "data": "2025-09-18T15:23:21.624Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 30,
+          "chave": "CII4HF82D2I",
+          "data": "2025-09-18T15:23:31.963Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 190,
+          "chave": "CII4HF92D2I",
+          "data": "2025-09-18T15:23:46.308Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 126,
+          "numeroDestino": "857869798",
+          "mb": 7168,
+          "data": "2025-09-18T15:24:46.794Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "857869798",
+          "mb": 1024,
+          "data": "2025-09-18T16:15:36.327Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "840243388",
+          "mb": 2048,
+          "data": "2025-09-18T17:50:29.160Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 175,
+          "chave": "PP250918.1326.O86959.",
+          "data": "2025-09-18T18:34:27.999Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845023212",
+          "mb": 1024,
+          "data": "2025-09-18T19:18:58.415Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845023212",
+          "mb": 1024,
+          "data": "2025-09-18T19:19:25.990Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "850204815",
+          "mb": 1024,
+          "data": "2025-09-18T19:34:55.680Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "846565853",
+          "mb": 1024,
+          "data": "2025-09-18T19:36:17.528Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "850204815",
+          "mb": 1024,
+          "data": "2025-09-18T19:37:03.631Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "850204815",
+          "mb": 1024,
+          "data": "2025-09-18T19:37:04.078Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "850204815",
+          "mb": 1024,
+          "data": "2025-09-18T19:37:45.428Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250918.2104.D15753.",
+          "data": "2025-09-18T20:10:33.665Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "858709383",
+          "mb": 2048,
+          "data": "2025-09-18T20:10:38.282Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845297337",
+          "mb": 1024,
+          "data": "2025-09-19T17:31:22.311Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIJ7HFJ1ZC5",
+          "data": "2025-09-19T17:52:02.346Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIJ7HF51ZC5",
+          "data": "2025-09-19T17:52:19.842Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "852259052",
+          "mb": 1024,
+          "data": "2025-09-19T23:01:55.502Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 3,
+          "chave": "CIJ0HFN4CCC",
+          "data": "2025-09-19T23:08:06.909Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 100,
+          "chave": "CIJ0HFN4CAC",
+          "data": "2025-09-19T23:08:22.733Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "857869798",
+          "mb": 1024,
+          "data": "2025-09-19T23:08:47.252Z"
+        }
+      ],
+      "transferenciasHoje": 2,
+      "totalCompras": 45056,
+      "ultimoComprovativo": 100
+    },
+    "120363042435315701@g.us": {
+      "saldo": 46,
+      "chavesUsadas": [
+        "PP250918.1018.C66900.",
+        "PP250917.1815.P12156.",
+        "CII3HF2ATUP",
+        "PP250918.1810.C78719.",
+        "PP250918.1810.C79719.",
+        "PP250918.2104.D25753.",
+        "PP250918.2104.D27753.",
+        "PP250918.2104.D21753.",
+        "CIJ9HFAG0HJ",
+        "PP250919.0845.S25241.",
+        "CIJ7HFH1ZC5",
+        "CIJ7HFJ1ZC5",
+        "CIJ6HFMOEQI"
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 20,
+          "chave": "PP250918.1018.C66900.",
+          "data": "2025-09-18T08:21:08.298Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "853225270",
+          "mb": 1024,
+          "data": "2025-09-18T08:21:24.636Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 25,
+          "chave": "PP250917.1815.P12156.",
+          "data": "2025-09-18T10:53:17.270Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "856143859",
+          "mb": 1024,
+          "data": "2025-09-18T10:53:34.777Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "840612254",
+          "mb": 1024,
+          "data": "2025-09-18T13:45:37.832Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 20,
+          "chave": "CII3HF2ATUP",
+          "data": "2025-09-18T15:00:35.478Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844908602",
+          "mb": 1024,
+          "data": "2025-09-18T15:01:25.006Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "842681127",
+          "mb": 1024,
+          "data": "2025-09-18T15:33:58.851Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250918.1810.C78719.",
+          "data": "2025-09-18T17:11:47.800Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 25,
+          "chave": "PP250918.1810.C79719.",
+          "data": "2025-09-18T17:12:14.681Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848671037",
+          "mb": 1024,
+          "data": "2025-09-18T17:12:40.873Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 54,
+          "numeroDestino": "840243388",
+          "mb": 3072,
+          "data": "2025-09-18T17:49:06.761Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "840243388",
+          "mb": 2048,
+          "data": "2025-09-18T17:49:49.930Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "842176965",
+          "mb": 1024,
+          "data": "2025-09-18T19:11:38.234Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250918.2104.D25753.",
+          "data": "2025-09-18T20:06:54.972Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 90,
+          "chave": "PP250918.2104.D27753.",
+          "data": "2025-09-18T20:09:08.442Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250918.2104.D21753.",
+          "data": "2025-09-18T20:09:34.578Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "858709383",
+          "mb": 2048,
+          "data": "2025-09-18T20:09:44.036Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 100,
+          "chave": "CIJ9HFAG0HJ",
+          "data": "2025-09-19T07:27:04.132Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 90,
+          "numeroDestino": "844755896",
+          "mb": 5120,
+          "pacote": "5GB",
+          "data": "2025-09-19T07:27:15.115Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.0845.S25241.",
+          "data": "2025-09-19T07:46:59.579Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "851570812",
+          "mb": 1024,
+          "pacote": "1GB",
+          "data": "2025-09-19T07:47:07.978Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "840612254",
+          "mb": 1024,
+          "data": "2025-09-19T10:48:20.939Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIJ7HFH1ZC5",
+          "data": "2025-09-19T15:09:22.068Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 180,
+          "chave": "CIJ7HFJ1ZC5",
+          "data": "2025-09-19T15:10:01.196Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848355945",
+          "mb": 1024,
+          "data": "2025-09-19T15:10:13.545Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848363324",
+          "mb": 1024,
+          "data": "2025-09-19T15:41:26.734Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "843704092",
+          "mb": 1024,
+          "data": "2025-09-19T16:24:04.915Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "843704092",
+          "mb": 1024,
+          "data": "2025-09-19T16:24:40.623Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844417573",
+          "mb": 1024,
+          "data": "2025-09-19T20:31:55.550Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844417573",
+          "mb": 1024,
+          "data": "2025-09-19T20:32:19.893Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844417573",
+          "mb": 1024,
+          "data": "2025-09-19T20:32:47.770Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIJ6HFMOEQI",
+          "data": "2025-09-19T21:18:13.140Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "849074818",
+          "mb": 1024,
+          "data": "2025-09-19T21:18:41.859Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "852259052",
+          "mb": 1024,
+          "data": "2025-09-19T22:58:08.571Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 30720,
+      "ultimoComprovativo": 18
+    },
+    "258848564316-1587546220@g.us": {
+      "saldo": -18,
+      "chavesUsadas": [
+        "CII7HF6OWJJ"
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "CII7HF6OWJJ",
+          "data": "2025-09-18T19:17:57.553Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "845023212",
+          "mb": 2048,
+          "data": "2025-09-18T19:18:10.192Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "853654727",
+          "mb": 1024,
+          "data": "2025-09-19T15:02:00.097Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 3072
+    },
+    "status@broadcast": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258875942732": {
+    "258875942732@s.whatsapp.net": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258851630326": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    },
+    "258848564316-1587546220@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "120363042435315701": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258867651600": {
+    "258848564316-1587546220@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "CII3HEXUNKV"
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CII3HEXUNKV",
+          "data": "2025-09-18T08:32:55.922Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "853549548",
+          "mb": 1024,
+          "data": "2025-09-18T08:33:33.746Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 1024
+    }
+  },
+  "258879277500": {
+    "258848564316-1608670874@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258861347171": {
+    "258848564316-1587546220@g.us": {
+      "saldo": 12,
+      "chavesUsadas": [
+        "PP250918.1107.L22641."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 30,
+          "chave": "PP250918.1107.L22641.",
+          "data": "2025-09-18T09:07:57.683Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "842047171",
+          "mb": 1024,
+          "data": "2025-09-18T09:08:07.912Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 1024
+    }
+  },
+  "258848122674": {
+    "120363042435315701@g.us": {
+      "saldo": 15,
+      "chavesUsadas": [
+        "PP250918.1157.N65416."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 15,
+          "chave": "PP250918.1157.N65416.",
+          "data": "2025-09-18T09:57:31.393Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258856143859": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "CII3HEZOYDL"
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CII3HEZOYDL",
+          "data": "2025-09-18T10:43:29.726Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "856143859",
+          "mb": 1024,
+          "data": "2025-09-18T10:52:34.288Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 1024
+    }
+  },
+  "258876928100": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250919.2019.X74439."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250919.2019.X74439.",
+          "data": "2025-09-19T19:20:38.320Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "846728100",
+          "mb": 1024,
+          "data": "2025-09-19T19:23:20.592Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "846728100",
+          "mb": 1024,
+          "data": "2025-09-19T19:25:48.381Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 2048,
+      "ultimoComprovativo": 36
+    }
+  },
+  "258848723229": {
+    "120363042435315701@g.us": {
+      "saldo": 13,
+      "chavesUsadas": [
+        "PP250918.1326.O86759."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 175,
+          "chave": "PP250918.1326.O86759.",
+          "data": "2025-09-18T11:28:15.696Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 162,
+          "numeroDestino": "848723229",
+          "mb": 9216,
+          "data": "2025-09-18T11:28:32.480Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 9216
+    }
+  },
+  "258878467175": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250918.1402.V01225.",
+        "PP250918.2136.K08202.",
+        "PP250919.1016.X99360.",
+        "PP250919.1701.M70089."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250918.1402.V01225.",
+          "data": "2025-09-18T13:12:31.862Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "850501773",
+          "mb": 1024,
+          "data": "2025-09-18T13:13:02.246Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250918.2136.K08202.",
+          "data": "2025-09-18T20:38:03.471Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "850501773",
+          "mb": 1024,
+          "data": "2025-09-18T20:38:32.440Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.1016.X99360.",
+          "data": "2025-09-19T09:17:01.529Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "850501773",
+          "mb": 1024,
+          "data": "2025-09-19T09:17:19.720Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.1701.M70089.",
+          "data": "2025-09-19T16:03:01.791Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "850501773",
+          "mb": 1024,
+          "data": "2025-09-19T16:03:16.724Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 4096
+    }
+  },
+  "258860105257": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    },
+    "258860105257@s.whatsapp.net": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258845772017": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "CII6HF2A782",
+        "CIJ0HFH1KUA",
+        "CIJ2HFKW198"
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 20,
+          "chave": "CII6HF2A782",
+          "data": "2025-09-18T14:49:45.550Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 20,
+          "numeroDestino": "845772017",
+          "mb": 1100,
+          "data": "2025-09-18T14:50:44.240Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIJ0HFH1KUA",
+          "data": "2025-09-19T15:07:37.678Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845772017",
+          "mb": 1024,
+          "data": "2025-09-19T15:07:47.167Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIJ2HFKW198",
+          "data": "2025-09-19T18:47:58.720Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "855168843",
+          "mb": 1024,
+          "data": "2025-09-19T18:48:22.984Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 3148,
+      "ultimoComprovativo": 0
+    }
+  },
+  "258842681127": {
+    "120363042435315701@g.us": {
+      "saldo": 15,
+      "chavesUsadas": [
+        "PP250918.1629.M39066.",
+        "PP250918.2101.F81642.",
+        "PP250919.2345.V46503."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250918.1629.M39066.",
+          "data": "2025-09-18T15:32:30.170Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "842681127",
+          "mb": 1024,
+          "data": "2025-09-18T15:33:01.040Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 15,
+          "chave": "PP250918.2101.F81642.",
+          "data": "2025-09-18T20:03:00.858Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.2345.V46503.",
+          "data": "2025-09-19T22:46:27.100Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "842681127",
+          "mb": 1024,
+          "data": "2025-09-19T22:47:07.125Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 2048,
+      "ultimoComprovativo": 0
+    }
+  },
+  "258840791962": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250918.1809.E07072.",
+        "PP250919.1353.T13637."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250918.1809.E07072.",
+          "data": "2025-09-18T17:10:36.950Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "840791962",
+          "mb": 1024,
+          "data": "2025-09-18T17:10:47.705Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.1353.T13637.",
+          "data": "2025-09-19T12:54:11.076Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "840791962",
+          "mb": 1024,
+          "data": "2025-09-19T12:54:27.848Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 2048
+    }
+  },
+  "258878787236": {
+    "258848564316-1587546220@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250918.1835.N60483.",
+        "PP250918.2234.A64180.",
+        "PP250919.1159.Y42629.",
+        "PP250919.1911.K46474."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250918.1835.N60483.",
+          "data": "2025-09-18T17:37:05.293Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845787236",
+          "mb": 1024,
+          "data": "2025-09-18T17:40:07.105Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250918.2234.A64180.",
+          "data": "2025-09-18T21:35:47.728Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845787236",
+          "mb": 1024,
+          "data": "2025-09-18T21:36:21.780Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.1159.Y42629.",
+          "data": "2025-09-19T11:00:23.564Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845787236",
+          "mb": 1024,
+          "data": "2025-09-19T11:04:05.675Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.1911.K46474.",
+          "data": "2025-09-19T18:12:52.069Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845787236",
+          "mb": 1024,
+          "data": "2025-09-19T18:13:07.497Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 4096,
+      "ultimoComprovativo": 0
+    }
+  },
+  "258840243388": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250919.1641.U16559."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.1641.U16559.",
+          "data": "2025-09-19T15:42:03.589Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "840243388",
+          "mb": 1024,
+          "data": "2025-09-19T15:42:45.425Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 1024
+    }
+  },
+  "258842256366": {
+    "258848564316-1608670874@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258873337911": {
+    "258848564316-1587546220@g.us": {
+      "saldo": 60,
+      "chavesUsadas": [
+        "PP250918.1955.K30278.",
+        "PP250919.1903.I19608."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 15,
+          "chave": "PP250918.1955.K30278.",
+          "data": "2025-09-18T19:00:17.029Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 45,
+          "chave": "PP250919.1903.I19608.",
+          "data": "2025-09-19T18:06:13.748Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 0,
+      "ultimoComprovativo": 45
+    }
+  },
+  "258842176965": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250918.2007.N58056."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250918.2007.N58056.",
+          "data": "2025-09-18T19:08:04.386Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "842176965",
+          "mb": 1024,
+          "data": "2025-09-18T19:10:22.794Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 1024
+    }
+  },
+  "258845023212": {
+    "258848564316-1587546220@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258852128034": {
+    "120363042435315701@g.us": {
+      "saldo": 18,
+      "chavesUsadas": [
+        "CII2HF6V260"
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CII2HF6V260",
+          "data": "2025-09-18T19:21:29.893Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258846565853": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250918.2022.U82371."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250918.2022.U82371.",
+          "data": "2025-09-18T19:34:33.847Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "846565853",
+          "mb": 1024,
+          "data": "2025-09-18T19:35:12.473Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 1024
+    }
+  },
+  "258852153763": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "CII7HF6UZL3",
+        "CIJ6HFEB0WC",
+        "CIJ9HFLNA49"
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CII7HF6UZL3",
+          "data": "2025-09-18T19:25:08.369Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIJ6HFEB0WC",
+          "data": "2025-09-19T11:51:09.381Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "852153763",
+          "mb": 2048,
+          "data": "2025-09-19T11:51:19.153Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIJ9HFLNA49",
+          "data": "2025-09-19T19:37:08.190Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "852153763",
+          "mb": 1024,
+          "data": "2025-09-19T19:37:19.622Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 3072,
+      "ultimoComprovativo": 0
+    }
+  },
+  "258855160714": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250918.2057.W55472."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250918.2057.W55472.",
+          "data": "2025-09-18T19:58:49.433Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "843704092",
+          "mb": 1024,
+          "data": "2025-09-18T19:59:18.408Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 1024
+    }
+  },
+  "258852995120": {
+    "120363042435315701@g.us": {
+      "saldo": 15,
+      "chavesUsadas": [
+        "PP250918.2103.A62766.",
+        "PP250918.2205.O88704."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250918.2103.A62766.",
+          "data": "2025-09-18T20:07:07.027Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "852773231",
+          "mb": 1024,
+          "data": "2025-09-18T20:07:21.911Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 15,
+          "chave": "PP250918.2205.O88704.",
+          "data": "2025-09-18T21:06:21.697Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 1024
+    }
+  },
+  "258853020301": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250918.2107.N99362.",
+        "PP250919.2123.B80545."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250918.2107.N99362.",
+          "data": "2025-09-18T20:08:02.619Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "853020301",
+          "mb": 1024,
+          "data": "2025-09-18T20:12:20.003Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.2123.B80545.",
+          "data": "2025-09-19T20:23:36.500Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "853020301",
+          "mb": 1024,
+          "data": "2025-09-19T20:24:06.963Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 2048,
+      "ultimoComprovativo": 0
+    }
+  },
+  "258857359936": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250918.2117.U20397."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250918.2117.U20397.",
+          "data": "2025-09-18T20:18:45.126Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "857359936",
+          "mb": 2048,
+          "data": "2025-09-18T20:19:02.368Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 2048
+    }
+  },
+  "258841540986": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258849074818": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258846757549": {
+    "258848564316-1587546220@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250918.2225.D60336."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250918.2225.D60336.",
+          "data": "2025-09-18T21:27:29.956Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "845793598",
+          "mb": 1024,
+          "data": "2025-09-18T21:30:59.180Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 1024
+    }
+  },
+  "258849296329": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "CIJ4HF93TCY",
+        "CIK2HFOBY06"
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIJ4HF93TCY",
+          "data": "2025-09-19T04:20:37.194Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848355945",
+          "mb": 1024,
+          "pacote": "1GB",
+          "data": "2025-09-19T04:20:51.446Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIK2HFOBY06",
+          "data": "2025-09-20T06:37:38.757Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848355945",
+          "mb": 1024,
+          "data": "2025-09-20T06:37:59.233Z"
+        }
+      ],
+      "transferenciasHoje": 1,
+      "totalCompras": 2048,
+      "ultimoComprovativo": 0
+    }
+  },
+  "258844755896": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258877760189": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258870520549": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250919.0939.P19704.",
+        "PP250919.1258.Q71262."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.0939.P19704.",
+          "data": "2025-09-19T09:13:17.307Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "856147760",
+          "mb": 1024,
+          "data": "2025-09-19T09:13:20.920Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250919.1258.Q71262.",
+          "data": "2025-09-19T12:02:42.871Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "856147760",
+          "mb": 2048,
+          "data": "2025-09-19T12:03:29.271Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 3072
+    }
+  },
+  "258868363322": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "CIJ9HFBLUJ1",
+        "CIJ1HFF8AUL",
+        "CIJ0HFJ4MAI"
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIJ9HFBLUJ1",
+          "data": "2025-09-19T08:57:26.266Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848363324",
+          "mb": 1024,
+          "data": "2025-09-19T08:58:58.602Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIJ1HFF8AUL",
+          "data": "2025-09-19T12:59:19.560Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848363324",
+          "mb": 1024,
+          "data": "2025-09-19T13:14:49.211Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIJ0HFJ4MAI",
+          "data": "2025-09-19T17:14:02.905Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "848363324",
+          "mb": 1024,
+          "data": "2025-09-19T17:14:48.772Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 3072
+    }
+  },
+  "258842079470": {
+    "120363042435315701@g.us": {
+      "saldo": 180,
+      "chavesUsadas": [
+        "PP250919.0959.L79954."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 180,
+          "chave": "PP250919.0959.L79954.",
+          "data": "2025-09-19T09:00:08.262Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258849191008": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250919.1017.G79908."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.1017.G79908.",
+          "data": "2025-09-19T11:50:07.539Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "849191008",
+          "mb": 1024,
+          "data": "2025-09-19T11:51:00.538Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 1024
+    }
+  },
+  "258860530200": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250919.1430.M67199."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 36,
+          "chave": "PP250919.1430.M67199.",
+          "data": "2025-09-19T13:31:04.721Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 36,
+          "numeroDestino": "847555868",
+          "mb": 2048,
+          "data": "2025-09-19T13:31:16.842Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 2048
+    },
+    "258860530200@s.whatsapp.net": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258853654727": {
+    "258848564316-1587546220@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "CID2HCXGWVG"
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CID2HCXGWVG",
+          "data": "2025-09-19T14:27:54.789Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "853654727",
+          "mb": 1024,
+          "data": "2025-09-19T14:59:18.056Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 1024
+    }
+  },
+  "258848504496": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258844417573": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250919.1710.R03604.",
+        "PP250919.2129.X18984."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.1710.R03604.",
+          "data": "2025-09-19T16:11:21.527Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "844417573",
+          "mb": 1024,
+          "data": "2025-09-19T16:11:29.794Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 54,
+          "chave": "PP250919.2129.X18984.",
+          "data": "2025-09-19T20:31:02.978Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 54,
+          "numeroDestino": "844417573",
+          "mb": 3072,
+          "data": "2025-09-19T20:31:11.428Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 4096,
+      "ultimoComprovativo": 0
+    }
+  },
+  "258870137213": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "PP250919.2003.H98297."
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "PP250919.2003.H98297.",
+          "data": "2025-09-19T19:03:34.842Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "858247511",
+          "mb": 1024,
+          "data": "2025-09-19T19:03:49.343Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 1024,
+      "ultimoComprovativo": 0
+    }
+  },
+  "120363403976096146": {
+    "120363403976096146@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [],
+      "historico": [],
+      "transferenciasHoje": 0,
+      "totalCompras": 0
+    }
+  },
+  "258874910103": {
+    "120363042435315701@g.us": {
+      "saldo": 0,
+      "chavesUsadas": [
+        "CIJ7HFLXJJX"
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 18,
+          "chave": "CIJ7HFLXJJX",
+          "data": "2025-09-19T19:57:38.090Z"
+        },
+        {
+          "tipo": "saida",
+          "valor": 18,
+          "numeroDestino": "857797567",
+          "mb": 1024,
+          "data": "2025-09-19T19:57:46.767Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 1024,
+      "ultimoComprovativo": 0
+    }
+  },
+  "258852259052": {
+    "120363042435315701@g.us": {
+      "saldo": 18,
+      "chavesUsadas": [
+        "CIJ1HFN3KRB",
+        "CIJ0HFN4CCC"
+      ],
+      "historico": [
+        {
+          "tipo": "entrada",
+          "valor": 15,
+          "chave": "CIJ1HFN3KRB",
+          "data": "2025-09-19T22:50:00.938Z"
+        },
+        {
+          "tipo": "entrada",
+          "valor": 3,
+          "chave": "CIJ0HFN4CCC",
+          "data": "2025-09-19T22:57:24.511Z"
+        }
+      ],
+      "transferenciasHoje": 0,
+      "totalCompras": 0,
+      "ultimoComprovativo": 3
+    }
+  }
+}
